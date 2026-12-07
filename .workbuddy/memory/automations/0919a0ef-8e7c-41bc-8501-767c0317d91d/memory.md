@@ -7,3 +7,9 @@
 - git：提交 e430df9「每周自动维护：刷新适配与备份」，5 个适配文件变更；push 成功（191aac6..e430df9）。
 - 健康检查：git status -sb 干净（## main...origin/main，无 ahead/behind）；manifest 在册且 SHA256 完整。
 - 异常：无。备份产物与 zip 未进 git（被 .gitignore 排除，属设计预期）。
+
+## 2026-11-30 09:06
+- 结果：成功。build 生成 5 个适配文件；备份快照 snapshot-20261130_090645.zip（27 文件，5 份在册，清理旧快照 snapshot-20261120_161245.zip）。
+- git：提交 bdb3c43「每周自动维护：刷新适配与备份」，6 文件变更（5 适配文件 + 自动化 memory.md）；push 成功（e430df9..bdb3c43）。
+- 健康检查：git status -sb 干净（## main...origin/main，无 ahead/behind）；manifest 在册，SHA256 d35a821e59ce18f3... 完整。
+- 异常：无。
